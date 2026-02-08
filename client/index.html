@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ringfall.io</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="ui-root">
+      <div id="lobby-panel" class="panel">
+        <h1>Ringfall.io</h1>
+        <p class="subtitle">Fast browser battle arena. Survive the collapse.</p>
+        <div class="field-row">
+          <label for="name-input">Name</label>
+          <input id="name-input" maxlength="18" value="Player" />
+        </div>
+        <div class="field-row">
+          <label for="color-input">Color</label>
+          <input id="color-input" type="color" value="#22c55e" />
+        </div>
+        <div class="field-row">
+          <label for="room-input">Room Code</label>
+          <input id="room-input" maxlength="6" placeholder="AUTO" />
+        </div>
+        <div class="button-row">
+          <button id="join-btn">Join / Create Room</button>
+          <button id="ready-btn" disabled>Ready</button>
+          <button id="start-btn" disabled>Start Match</button>
+        </div>
+        <div id="room-label">Room: -</div>
+        <div id="lobby-list"></div>
+        <div id="controls-note">
+          WASD move, mouse aim, LMB fire/use, RMB reload/throw, E interact, 1-4 slots, Space dash, F fullscreen.
+        </div>
+      </div>
+      <div id="hud" class="panel hidden"></div>
+      <div id="event-feed" class="panel hidden"></div>
+      <div id="winner-banner" class="panel hidden"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+export type MatchPhase = "LOBBY" | "DROP" | "RUNNING" | "FINAL" | "ENDED";
+export declare const WORLD_SIZE = 2000;
+export declare const WORLD_CENTER: {
+    x: number;
+    y: number;
+};
+export declare const MAX_PLAYERS = 4;
+export declare const MIN_PLAYERS = 2;
+export declare const VIEW_RADIUS = 900;
+export declare const SERVER_TICK_RATE = 30;
+export declare const SNAPSHOT_RATE = 12;
+export declare const INPUT_SEND_RATE = 20;
+export declare const PLAYER_RADIUS = 16;
+export declare const PLAYER_MAX_HP = 100;
+export declare const PLAYER_MAX_SHIELD = 100;
+export declare const PLAYER_MAX_STAMINA = 100;
+export declare const PLAYER_MOVE_SPEED = 220;
+export declare const DASH_BURST_SPEED = 380;
+export declare const DASH_DURATION = 0.12;
+export declare const DASH_COOLDOWN = 2.5;
+export declare const DASH_STAMINA_COST = 25;
+export declare const STAMINA_REGEN_PER_SECOND = 18;
+export declare const STAMINA_REGEN_DELAY = 0.4;
+export declare const INTERACT_RANGE = 70;
+export declare const CHEST_OPEN_TIME = 0.4;
+export declare const MATCH_END_DELAY_SECONDS = 10;
+export declare const DROP_PHASE_SECONDS = 7;
+export type RingStage = {
+    startRadius: number;
+    waitSeconds: number;
+    targetRadius: number;
+    shrinkSeconds: number;
+    damagePerSecond: number;
+};
+export declare const RING_STAGES: RingStage[];
+export declare const SUDDEN_DEATH_DELAY = 20;
+export declare const SUDDEN_DEATH_MULTIPLIER = 1.5;
