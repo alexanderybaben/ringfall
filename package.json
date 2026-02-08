@@ -1,0 +1,24 @@
+{
+  "name": "ringfall",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "predev": "npm run build --workspace @ringfall/shared",
+    "pretest": "npm run build --workspace @ringfall/shared",
+    "dev": "concurrently \"npm run dev --workspace @ringfall/shared\" \"npm run dev --workspace @ringfall/server\" \"npm run dev --workspace @ringfall/client\"",
+    "dev:server": "npm run dev --workspace @ringfall/server",
+    "dev:client": "npm run dev --workspace @ringfall/client",
+    "build": "npm run build --workspace @ringfall/shared && npm run build --workspace @ringfall/server && npm run build --workspace @ringfall/client",
+    "test": "npm run test --workspace @ringfall/shared && npm run test --workspace @ringfall/server && npm run test --workspace @ringfall/client",
+    "test:integration": "node tests/integration/match-flow.mjs",
+    "test:load": "node tests/load/room-burst.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
